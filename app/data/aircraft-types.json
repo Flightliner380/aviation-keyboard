@@ -1,0 +1,10 @@
+[
+  { "designator": "A320", "name": "Airbus A320" },
+  { "designator": "A321", "name": "Airbus A321" },
+  { "designator": "A333", "name": "Airbus A330-300" },
+  { "designator": "B738", "name": "Boeing 737-800" },
+  { "designator": "B77W", "name": "Boeing 777-300ER" },
+  { "designator": "B789", "name": "Boeing 787-9" },
+  { "designator": "C172", "name": "Cessna 172" },
+  { "designator": "E190", "name": "Embraer 190" }
+]

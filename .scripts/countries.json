@@ -1,0 +1,1307 @@
+[
+  {
+    "prefix": "B-",
+    "country": "China",
+    "flag": "🇨🇳"
+  },
+  {
+    "prefix": "2-",
+    "country": "Guernsey",
+    "flag": "🇬🇬"
+  },
+  {
+    "prefix": "3A-",
+    "country": "Monaco",
+    "flag": "🇲🇨"
+  },
+  {
+    "prefix": "3B-",
+    "country": "Mauritius",
+    "flag": "🇲🇺"
+  },
+  {
+    "prefix": "3C-",
+    "country": "Equatorial Guinea",
+    "flag": "🇬🇶"
+  },
+  {
+    "prefix": "3D-",
+    "country": "Swaziland",
+    "flag": "🇸🇿"
+  },
+  {
+    "prefix": "3X-",
+    "country": "Guinea",
+    "flag": "🇬🇳"
+  },
+  {
+    "prefix": "4K-",
+    "country": "Azerbaijan",
+    "flag": "🇦🇿"
+  },
+  {
+    "prefix": "4L-",
+    "country": "Georgia",
+    "flag": "🇬🇪"
+  },
+  {
+    "prefix": "4O-",
+    "country": "Montenegro",
+    "flag": "🇲🇪"
+  },
+  {
+    "prefix": "4R-",
+    "country": "Sri Lanka",
+    "flag": "🇱🇰"
+  },
+  {
+    "prefix": "4U-",
+    "country": null,
+    "flag": ""
+  },
+  {
+    "prefix": "4W-",
+    "country": null,
+    "flag": "🇾🇪"
+  },
+  {
+    "prefix": "4X-",
+    "country": "Israel",
+    "flag": "🇮🇱"
+  },
+  {
+    "prefix": "5A-",
+    "country": "Libya",
+    "flag": "🇱🇾"
+  },
+  {
+    "prefix": "5B-",
+    "country": "Cyprus",
+    "flag": "🇨🇾"
+  },
+  {
+    "prefix": "5H-",
+    "country": "Tanzania",
+    "flag": "🇹🇿"
+  },
+  {
+    "prefix": "5N-",
+    "country": "Nigeria",
+    "flag": "🇳🇬"
+  },
+  {
+    "prefix": "5R-",
+    "country": "Madagascar",
+    "flag": "🇲🇬"
+  },
+  {
+    "prefix": "5T-",
+    "country": "Mauritania",
+    "flag": "🇲🇷"
+  },
+  {
+    "prefix": "5U-",
+    "country": "Niger",
+    "flag": "🇳🇪"
+  },
+  {
+    "prefix": "5V-",
+    "country": "Togo",
+    "flag": "🇹🇬"
+  },
+  {
+    "prefix": "5W-",
+    "country": "Samoa",
+    "flag": "🇼🇸"
+  },
+  {
+    "prefix": "5X-",
+    "country": "Uganda",
+    "flag": "🇺🇬"
+  },
+  {
+    "prefix": "5Y-",
+    "country": "Kenya",
+    "flag": "🇰🇪"
+  },
+  {
+    "prefix": "6O-",
+    "country": null,
+    "flag": "🇸🇴"
+  },
+  {
+    "prefix": "6V-",
+    "country": "Senegal",
+    "flag": "🇸🇳"
+  },
+  {
+    "prefix": "6Y-",
+    "country": "Jamaica",
+    "flag": "🇯🇲"
+  },
+  {
+    "prefix": "7O-",
+    "country": "Yemen",
+    "flag": "🇾🇪"
+  },
+  {
+    "prefix": "7P-",
+    "country": "Lesotho",
+    "flag": "🇱🇸"
+  },
+  {
+    "prefix": "7Q-",
+    "country": "Malawi",
+    "flag": "🇲🇼"
+  },
+  {
+    "prefix": "7T-",
+    "country": "Algeria",
+    "flag": "🇩🇿"
+  },
+  {
+    "prefix": "8P-",
+    "country": null,
+    "flag": "🇧🇧"
+  },
+  {
+    "prefix": "8Q-",
+    "country": "Maldives",
+    "flag": "🇲🇻"
+  },
+  {
+    "prefix": "8R-",
+    "country": "Guyana",
+    "flag": "🇬🇾"
+  },
+  {
+    "prefix": "9A-",
+    "country": "Croatia",
+    "flag": "🇭🇷"
+  },
+  {
+    "prefix": "9G-",
+    "country": "Ghana",
+    "flag": "🇬🇭"
+  },
+  {
+    "prefix": "9H-",
+    "country": "Malta",
+    "flag": "🇲🇹"
+  },
+  {
+    "prefix": "9J-",
+    "country": "Zambia",
+    "flag": "🇿🇲"
+  },
+  {
+    "prefix": "9K-",
+    "country": "Kuwait",
+    "flag": "🇰🇼"
+  },
+  {
+    "prefix": "9L-",
+    "country": "Sierra Leone",
+    "flag": "🇸🇱"
+  },
+  {
+    "prefix": "9M-",
+    "country": "Malaysia",
+    "flag": "🇲🇾"
+  },
+  {
+    "prefix": "9N-",
+    "country": "Nepal",
+    "flag": "🇳🇵"
+  },
+  {
+    "prefix": "9Q-",
+    "country": "Congo, Democratic Republic",
+    "flag": ""
+  },
+  {
+    "prefix": "9T-",
+    "country": null,
+    "flag": ""
+  },
+  {
+    "prefix": "9U-",
+    "country": "Burundi",
+    "flag": "🇧🇮"
+  },
+  {
+    "prefix": "9V-",
+    "country": "Singapore",
+    "flag": "🇸🇬"
+  },
+  {
+    "prefix": "9XR-",
+    "country": "Rwanda",
+    "flag": "🇷🇼"
+  },
+  {
+    "prefix": "9Y-",
+    "country": "Trinidad & Tobago",
+    "flag": "🇹🇹"
+  },
+  {
+    "prefix": "A!-",
+    "country": "Unknown",
+    "flag": ""
+  },
+  {
+    "prefix": "A2-",
+    "country": "Botswana",
+    "flag": "🇧🇼"
+  },
+  {
+    "prefix": "A3-",
+    "country": "Tonga",
+    "flag": "🇹🇴"
+  },
+  {
+    "prefix": "A4O-",
+    "country": "Oman",
+    "flag": "🇴🇲"
+  },
+  {
+    "prefix": "A5-",
+    "country": "Bhutan",
+    "flag": "🇧🇹"
+  },
+  {
+    "prefix": "A6-",
+    "country": "United Arab Emirates",
+    "flag": "🇦🇪"
+  },
+  {
+    "prefix": "A7-",
+    "country": "Qatar",
+    "flag": "🇶🇦"
+  },
+  {
+    "prefix": "A9C-",
+    "country": "Bahrain",
+    "flag": "🇧🇭"
+  },
+  {
+    "prefix": "AP-",
+    "country": "Pakistan",
+    "flag": "🇵🇰"
+  },
+  {
+    "prefix": "B-",
+    "country": "Taiwan",
+    "flag": "🇹🇼"
+  },
+  {
+    "prefix": "B-H",
+    "country": "China, Hong Kong",
+    "flag": "🇭🇰"
+  },
+  {
+    "prefix": "B-M",
+    "country": "China, Macao",
+    "flag": "🇲🇴"
+  },
+  {
+    "prefix": "C-",
+    "country": "Canada",
+    "flag": "🇨🇦"
+  },
+  {
+    "prefix": "C2-",
+    "country": "Nauru",
+    "flag": "🇳🇷"
+  },
+  {
+    "prefix": "C3-",
+    "country": "Andorra",
+    "flag": "🇦🇩"
+  },
+  {
+    "prefix": "C5-",
+    "country": "Gambia",
+    "flag": "🇬🇲"
+  },
+  {
+    "prefix": "C6-",
+    "country": "Bahamas",
+    "flag": "🇧🇸"
+  },
+  {
+    "prefix": "C9-",
+    "country": "Mozambique",
+    "flag": "🇲🇿"
+  },
+  {
+    "prefix": "CC-",
+    "country": "Chile",
+    "flag": "🇨🇱"
+  },
+  {
+    "prefix": "CN-",
+    "country": "Morocco",
+    "flag": "🇲🇦"
+  },
+  {
+    "prefix": "CP-",
+    "country": "Bolivia",
+    "flag": "🇧🇴"
+  },
+  {
+    "prefix": "CS-",
+    "country": "Portugal",
+    "flag": "🇵🇹"
+  },
+  {
+    "prefix": "CU-",
+    "country": "Cuba",
+    "flag": "🇨🇺"
+  },
+  {
+    "prefix": "CX-",
+    "country": "Uruguay",
+    "flag": "🇺🇾"
+  },
+  {
+    "prefix": "D-",
+    "country": "Germany",
+    "flag": "🇩🇪"
+  },
+  {
+    "prefix": "D2-",
+    "country": "Angola",
+    "flag": "🇦🇴"
+  },
+  {
+    "prefix": "D4-",
+    "country": "Cape Verde",
+    "flag": "🇨🇻"
+  },
+  {
+    "prefix": "D6-",
+    "country": "Comoros",
+    "flag": "🇰🇲"
+  },
+  {
+    "prefix": "DQ-",
+    "country": "Fiji",
+    "flag": "🇫🇯"
+  },
+  {
+    "prefix": "E3-",
+    "country": "Eritrea",
+    "flag": "🇪🇷"
+  },
+  {
+    "prefix": "E5-",
+    "country": "Cook Islands",
+    "flag": "🇨🇰"
+  },
+  {
+    "prefix": "E7-",
+    "country": "Bosnia-Herzegovina",
+    "flag": "🇧🇦"
+  },
+  {
+    "prefix": "EC-",
+    "country": "Spain",
+    "flag": "🇪🇸"
+  },
+  {
+    "prefix": "EI-",
+    "country": "Ireland",
+    "flag": "🇮🇪"
+  },
+  {
+    "prefix": "EK-",
+    "country": "Armenia",
+    "flag": "🇦🇲"
+  },
+  {
+    "prefix": "EL-",
+    "country": "Liberia",
+    "flag": "🇱🇷"
+  },
+  {
+    "prefix": "EP-",
+    "country": "Iran",
+    "flag": "🇮🇷"
+  },
+  {
+    "prefix": "ER-",
+    "country": "Moldova",
+    "flag": "🇲🇩"
+  },
+  {
+    "prefix": "ES-",
+    "country": "Estonia",
+    "flag": "🇪🇪"
+  },
+  {
+    "prefix": "ET-",
+    "country": "Ethiopia",
+    "flag": "🇪🇹"
+  },
+  {
+    "prefix": "EW-",
+    "country": "Belarus",
+    "flag": "🇧🇾"
+  },
+  {
+    "prefix": "EX-",
+    "country": "Kyrgyzstan",
+    "flag": "🇰🇬"
+  },
+  {
+    "prefix": "EY-",
+    "country": "Tajikistan",
+    "flag": "🇹🇯"
+  },
+  {
+    "prefix": "EZ-",
+    "country": "Turkmenistan",
+    "flag": "🇹🇲"
+  },
+  {
+    "prefix": "F-",
+    "country": "France",
+    "flag": "🇫🇷"
+  },
+  {
+    "prefix": "G-",
+    "country": "United Kingdom",
+    "flag": "🇬🇧"
+  },
+  {
+    "prefix": "H4-",
+    "country": "Solomon Islands",
+    "flag": "🇸🇧"
+  },
+  {
+    "prefix": "HA-",
+    "country": "Hungary",
+    "flag": "🇭🇺"
+  },
+  {
+    "prefix": "HB-",
+    "country": "Switzerland",
+    "flag": "🇨🇭"
+  },
+  {
+    "prefix": "HC-",
+    "country": "Ecuador",
+    "flag": "🇪🇨"
+  },
+  {
+    "prefix": "HH-",
+    "country": "Haiti",
+    "flag": "🇭🇹"
+  },
+  {
+    "prefix": "HI-",
+    "country": "Dominican Republic",
+    "flag": "🇩🇴"
+  },
+  {
+    "prefix": "HK-",
+    "country": "Colombia",
+    "flag": "🇨🇴"
+  },
+  {
+    "prefix": "HL",
+    "country": "South Korea",
+    "flag": "🇰🇷"
+  },
+  {
+    "prefix": "HP-",
+    "country": "Panama",
+    "flag": "🇵🇦"
+  },
+  {
+    "prefix": "HR-",
+    "country": "Honduras",
+    "flag": "🇭🇳"
+  },
+  {
+    "prefix": "HS-",
+    "country": "Thailand",
+    "flag": "🇹🇭"
+  },
+  {
+    "prefix": "HV-",
+    "country": null,
+    "flag": "🇻🇦"
+  },
+  {
+    "prefix": "HZ-",
+    "country": "Saudi Arabia",
+    "flag": "🇸🇦"
+  },
+  {
+    "prefix": "I-",
+    "country": "Italy",
+    "flag": "🇮🇹"
+  },
+  {
+    "prefix": "J2-",
+    "country": "Djibouti",
+    "flag": "🇩🇯"
+  },
+  {
+    "prefix": "J3-",
+    "country": "Grenada",
+    "flag": "🇬🇩"
+  },
+  {
+    "prefix": "J5-",
+    "country": "Guinea Bissau",
+    "flag": "🇬🇼"
+  },
+  {
+    "prefix": "J6-",
+    "country": "St. Lucia",
+    "flag": "🇱🇨"
+  },
+  {
+    "prefix": "J7-",
+    "country": "Dominica",
+    "flag": "🇩🇲"
+  },
+  {
+    "prefix": "J8-",
+    "country": "St.Vincent and the Grenadines",
+    "flag": "🇻🇨"
+  },
+  {
+    "prefix": "JA",
+    "country": "Japan",
+    "flag": "🇯🇵"
+  },
+  {
+    "prefix": "JU-",
+    "country": "Mongolia",
+    "flag": "🇲🇳"
+  },
+  {
+    "prefix": "JY-",
+    "country": "Jordan",
+    "flag": "🇯🇴"
+  },
+  {
+    "prefix": "LN-",
+    "country": "Norway",
+    "flag": "🇳🇴"
+  },
+  {
+    "prefix": "LV-",
+    "country": "Argentina",
+    "flag": "🇦🇷"
+  },
+  {
+    "prefix": "LX-",
+    "country": "Luxembourg",
+    "flag": "🇱🇺"
+  },
+  {
+    "prefix": "LXN-",
+    "country": null,
+    "flag": ""
+  },
+  {
+    "prefix": "LY-",
+    "country": "Lithuania",
+    "flag": "🇱🇹"
+  },
+  {
+    "prefix": "LZ-",
+    "country": "Bulgaria",
+    "flag": "🇧🇬"
+  },
+  {
+    "prefix": "M-",
+    "country": "Isle of Man",
+    "flag": "🇮🇲"
+  },
+  {
+    "prefix": "MI-",
+    "country": "Marshall Islands",
+    "flag": "🇲🇭"
+  },
+  {
+    "prefix": "N",
+    "country": "United States",
+    "flag": "🇺🇸"
+  },
+  {
+    "prefix": "N",
+    "country": null,
+    "flag": "🇺🇸"
+  },
+  {
+    "prefix": "OB-",
+    "country": "Peru",
+    "flag": "🇵🇪"
+  },
+  {
+    "prefix": "OD-",
+    "country": "Lebanon",
+    "flag": "🇱🇧"
+  },
+  {
+    "prefix": "OE-",
+    "country": "Austria",
+    "flag": "🇦🇹"
+  },
+  {
+    "prefix": "OH-",
+    "country": "Finland",
+    "flag": "🇫🇮"
+  },
+  {
+    "prefix": "OK-",
+    "country": "Czech Republic",
+    "flag": "🇨🇿"
+  },
+  {
+    "prefix": "OM-",
+    "country": "Slovakia",
+    "flag": "🇸🇰"
+  },
+  {
+    "prefix": "OO-",
+    "country": "Belgium",
+    "flag": "🇧🇪"
+  },
+  {
+    "prefix": "OY-",
+    "country": "Denmark",
+    "flag": "🇩🇰"
+  },
+  {
+    "prefix": "P-",
+    "country": "North Korea",
+    "flag": "🇰🇵"
+  },
+  {
+    "prefix": "P2-",
+    "country": "Papua New Guinea",
+    "flag": "🇵🇬"
+  },
+  {
+    "prefix": "P4-",
+    "country": "Aruba",
+    "flag": "🇦🇼"
+  },
+  {
+    "prefix": "PH-",
+    "country": "Netherlands",
+    "flag": "🇳🇱"
+  },
+  {
+    "prefix": "PJ-",
+    "country": "Netherlands Antilles",
+    "flag": ""
+  },
+  {
+    "prefix": "PK-",
+    "country": "Indonesia",
+    "flag": "🇮🇩"
+  },
+  {
+    "prefix": "PP-",
+    "country": "Brazil",
+    "flag": "🇧🇷"
+  },
+  {
+    "prefix": "PZ-",
+    "country": "Suriname",
+    "flag": "🇸🇷"
+  },
+  {
+    "prefix": "RA-",
+    "country": "Russia",
+    "flag": "🇷🇺"
+  },
+  {
+    "prefix": "RC-",
+    "country": null,
+    "flag": "🇭🇷"
+  },
+  {
+    "prefix": "RDPL-",
+    "country": "Laos",
+    "flag": "🇱🇦"
+  },
+  {
+    "prefix": "RP-",
+    "country": "Philippines",
+    "flag": "🇵🇭"
+  },
+  {
+    "prefix": "S2-",
+    "country": "Bangladesh",
+    "flag": "🇧🇩"
+  },
+  {
+    "prefix": "S5-",
+    "country": "Slovenia",
+    "flag": "🇸🇮"
+  },
+  {
+    "prefix": "S7-",
+    "country": "Seychelles",
+    "flag": "🇸🇨"
+  },
+  {
+    "prefix": "S9-",
+    "country": "Sao Tome and Principe",
+    "flag": "🇸🇹"
+  },
+  {
+    "prefix": "SE-",
+    "country": "Sweden",
+    "flag": "🇸🇪"
+  },
+  {
+    "prefix": "SP-",
+    "country": "Poland",
+    "flag": "🇵🇱"
+  },
+  {
+    "prefix": "ST-",
+    "country": "Sudan",
+    "flag": "🇸🇩"
+  },
+  {
+    "prefix": "SU-",
+    "country": "Egypt",
+    "flag": "🇪🇬"
+  },
+  {
+    "prefix": "SU-Y",
+    "country": null,
+    "flag": "🇵🇸"
+  },
+  {
+    "prefix": "SX-",
+    "country": "Greece",
+    "flag": "🇬🇷"
+  },
+  {
+    "prefix": "T2-",
+    "country": null,
+    "flag": "🇹🇻"
+  },
+  {
+    "prefix": "T3-",
+    "country": "Kiribati",
+    "flag": "🇰🇮"
+  },
+  {
+    "prefix": "T7-",
+    "country": null,
+    "flag": "🇸🇲"
+  },
+  {
+    "prefix": "T8A-",
+    "country": null,
+    "flag": "🇵🇼"
+  },
+  {
+    "prefix": "T9-",
+    "country": null,
+    "flag": "🇧🇦"
+  },
+  {
+    "prefix": "TC-",
+    "country": "Turkey",
+    "flag": "🇹🇷"
+  },
+  {
+    "prefix": "TF-",
+    "country": "Iceland",
+    "flag": "🇮🇸"
+  },
+  {
+    "prefix": "TG-",
+    "country": "Guatemala",
+    "flag": "🇬🇹"
+  },
+  {
+    "prefix": "TI-",
+    "country": "Costa Rica",
+    "flag": "🇨🇷"
+  },
+  {
+    "prefix": "TJ-",
+    "country": "Cameroon",
+    "flag": "🇨🇲"
+  },
+  {
+    "prefix": "TL-",
+    "country": "Central African Republic",
+    "flag": "🇨🇫"
+  },
+  {
+    "prefix": "TN-",
+    "country": "Congo",
+    "flag": "🇨🇬"
+  },
+  {
+    "prefix": "TR-",
+    "country": "Gabon",
+    "flag": "🇬🇦"
+  },
+  {
+    "prefix": "TS-",
+    "country": "Tunisia",
+    "flag": "🇹🇳"
+  },
+  {
+    "prefix": "TT-",
+    "country": "Chad",
+    "flag": "🇹🇩"
+  },
+  {
+    "prefix": "TU-",
+    "country": "Cote d Ivoire",
+    "flag": "🇨🇮"
+  },
+  {
+    "prefix": "TY-",
+    "country": "Benin",
+    "flag": "🇧🇯"
+  },
+  {
+    "prefix": "TZ-",
+    "country": "Mali",
+    "flag": "🇲🇱"
+  },
+  {
+    "prefix": "UK",
+    "country": "Uzbekistan",
+    "flag": "🇺🇿"
+  },
+  {
+    "prefix": "UN-",
+    "country": null,
+    "flag": "🇰🇿"
+  },
+  {
+    "prefix": "UP-",
+    "country": "Kazakhstan",
+    "flag": "🇰🇿"
+  },
+  {
+    "prefix": "UR-",
+    "country": "Ukraine",
+    "flag": "🇺🇦"
+  },
+  {
+    "prefix": "V2-",
+    "country": "Antigua",
+    "flag": "🇦🇬"
+  },
+  {
+    "prefix": "V3-",
+    "country": "Belize",
+    "flag": "🇧🇿"
+  },
+  {
+    "prefix": "V4-",
+    "country": null,
+    "flag": "🇰🇳"
+  },
+  {
+    "prefix": "V5-",
+    "country": "Namibia",
+    "flag": "🇳🇦"
+  },
+  {
+    "prefix": "V6-",
+    "country": "Micronesia",
+    "flag": "🇫🇲"
+  },
+  {
+    "prefix": "V7-",
+    "country": null,
+    "flag": "🇲🇭"
+  },
+  {
+    "prefix": "V8-",
+    "country": "Brunei",
+    "flag": "🇧🇳"
+  },
+  {
+    "prefix": "VH-",
+    "country": "Australia",
+    "flag": "🇦🇺"
+  },
+  {
+    "prefix": "VN-",
+    "country": "Vietnam",
+    "flag": "🇻🇳"
+  },
+  {
+    "prefix": "VP-B",
+    "country": "Bermuda",
+    "flag": "🇧🇲"
+  },
+  {
+    "prefix": "VP-B",
+    "country": null,
+    "flag": "🇧🇲"
+  },
+  {
+    "prefix": "VP-C",
+    "country": "Cayman Islands",
+    "flag": "🇰🇾"
+  },
+  {
+    "prefix": "VP-F",
+    "country": "Falkland Islands",
+    "flag": "🇫🇰"
+  },
+  {
+    "prefix": "VP-G",
+    "country": null,
+    "flag": "🇬🇮"
+  },
+  {
+    "prefix": "VP-LA",
+    "country": "Anguilla",
+    "flag": "🇦🇮"
+  },
+  {
+    "prefix": "VP-LM",
+    "country": "Montserrat",
+    "flag": "🇲🇸"
+  },
+  {
+    "prefix": "VP-LV",
+    "country": "British Virgin Islands",
+    "flag": "🇻🇬"
+  },
+  {
+    "prefix": "VQ-T",
+    "country": "Turks and Caicos Islands",
+    "flag": "🇹🇨"
+  },
+  {
+    "prefix": "VS-",
+    "country": null,
+    "flag": "🇧🇳"
+  },
+  {
+    "prefix": "VT-",
+    "country": "India",
+    "flag": "🇮🇳"
+  },
+  {
+    "prefix": "X4-",
+    "country": null,
+    "flag": ""
+  },
+  {
+    "prefix": "X6-",
+    "country": null,
+    "flag": ""
+  },
+  {
+    "prefix": "XA-",
+    "country": "Mexico",
+    "flag": "🇲🇽"
+  },
+  {
+    "prefix": "XA-",
+    "country": null,
+    "flag": "🇲🇽"
+  },
+  {
+    "prefix": "XT-",
+    "country": "Burkina Faso",
+    "flag": "🇧🇫"
+  },
+  {
+    "prefix": "XU-",
+    "country": "Cambodia",
+    "flag": "🇰🇭"
+  },
+  {
+    "prefix": "XXX-",
+    "country": null,
+    "flag": "🇦🇶"
+  },
+  {
+    "prefix": "XXX-",
+    "country": "American Samoa",
+    "flag": "🇦🇸"
+  },
+  {
+    "prefix": "XXX-",
+    "country": null,
+    "flag": "🇦🇽"
+  },
+  {
+    "prefix": "XXX-",
+    "country": "Saint Barthelemy",
+    "flag": "🇧🇱"
+  },
+  {
+    "prefix": "XXX-",
+    "country": null,
+    "flag": "🇧🇻"
+  },
+  {
+    "prefix": "XXX-",
+    "country": null,
+    "flag": "🇨🇨"
+  },
+  {
+    "prefix": "XXX-",
+    "country": null,
+    "flag": "🇨🇽"
+  },
+  {
+    "prefix": "XXX-",
+    "country": null,
+    "flag": "🇪🇭"
+  },
+  {
+    "prefix": "XXX-",
+    "country": "Faroe Islands",
+    "flag": "🇫🇴"
+  },
+  {
+    "prefix": "XXX-",
+    "country": "French Guiana",
+    "flag": "🇬🇫"
+  },
+  {
+    "prefix": "XXX-",
+    "country": "Greenland",
+    "flag": "🇬🇱"
+  },
+  {
+    "prefix": "XXX-",
+    "country": "Guadeloupe",
+    "flag": "🇬🇵"
+  },
+  {
+    "prefix": "XXX-",
+    "country": null,
+    "flag": "🇬🇸"
+  },
+  {
+    "prefix": "XXX-",
+    "country": "Guam",
+    "flag": "🇬🇺"
+  },
+  {
+    "prefix": "XXX-",
+    "country": null,
+    "flag": "🇭🇲"
+  },
+  {
+    "prefix": "XXX-",
+    "country": null,
+    "flag": "🇮🇴"
+  },
+  {
+    "prefix": "XXX-",
+    "country": "Liechtenstein",
+    "flag": "🇱🇮"
+  },
+  {
+    "prefix": "XXX-",
+    "country": null,
+    "flag": "🇲🇵"
+  },
+  {
+    "prefix": "XXX-",
+    "country": "Martinique",
+    "flag": "🇲🇶"
+  },
+  {
+    "prefix": "XXX-",
+    "country": null,
+    "flag": "🇸🇽"
+  },
+  {
+    "prefix": "XXX-",
+    "country": "New Caledonia",
+    "flag": "🇳🇨"
+  },
+  {
+    "prefix": "XXX-",
+    "country": null,
+    "flag": "🇳🇫"
+  },
+  {
+    "prefix": "XXX-",
+    "country": null,
+    "flag": "🇳🇺"
+  },
+  {
+    "prefix": "XXX-",
+    "country": "French Polynesia",
+    "flag": "🇵🇫"
+  },
+  {
+    "prefix": "XXX-",
+    "country": "St. Pierre and Miquelon",
+    "flag": "🇵🇲"
+  },
+  {
+    "prefix": "XXX-",
+    "country": null,
+    "flag": "🇵🇳"
+  },
+  {
+    "prefix": "XXX-",
+    "country": "Puerto Rico",
+    "flag": "🇵🇷"
+  },
+  {
+    "prefix": "XXX-",
+    "country": "Reunion",
+    "flag": "🇷🇪"
+  },
+  {
+    "prefix": "XXX-",
+    "country": "Serbia",
+    "flag": "🇷🇸"
+  },
+  {
+    "prefix": "XXX-",
+    "country": null,
+    "flag": "🇸🇭"
+  },
+  {
+    "prefix": "XXX-",
+    "country": null,
+    "flag": "🇸🇯"
+  },
+  {
+    "prefix": "XXX-",
+    "country": null,
+    "flag": "🇹🇫"
+  },
+  {
+    "prefix": "XXX-",
+    "country": null,
+    "flag": "🇹🇰"
+  },
+  {
+    "prefix": "XXX-",
+    "country": null,
+    "flag": "🇹🇱"
+  },
+  {
+    "prefix": "XXX-",
+    "country": "US Virgin Islands",
+    "flag": "🇻🇮"
+  },
+  {
+    "prefix": "XXX-",
+    "country": null,
+    "flag": "🇼🇫"
+  },
+  {
+    "prefix": "XXX-",
+    "country": null,
+    "flag": "🇾🇹"
+  },
+  {
+    "prefix": "XY-",
+    "country": "Myanmar",
+    "flag": "🇲🇲"
+  },
+  {
+    "prefix": "YA-",
+    "country": "Afghanistan",
+    "flag": "🇦🇫"
+  },
+  {
+    "prefix": "YI-",
+    "country": "Iraq",
+    "flag": "🇮🇶"
+  },
+  {
+    "prefix": "YJ-",
+    "country": "Vanuatu",
+    "flag": "🇻🇺"
+  },
+  {
+    "prefix": "YK-",
+    "country": "Syria",
+    "flag": "🇸🇾"
+  },
+  {
+    "prefix": "YL-",
+    "country": "Latvia",
+    "flag": "🇱🇻"
+  },
+  {
+    "prefix": "YN-",
+    "country": "Nicaragua",
+    "flag": "🇳🇮"
+  },
+  {
+    "prefix": "YR-",
+    "country": "Romania",
+    "flag": "🇷🇴"
+  },
+  {
+    "prefix": "YS-",
+    "country": "El Salvador",
+    "flag": "🇸🇻"
+  },
+  {
+    "prefix": "YU-",
+    "country": "Serbia and Montenegro",
+    "flag": ""
+  },
+  {
+    "prefix": "YV-",
+    "country": "Venezuela",
+    "flag": "🇻🇪"
+  },
+  {
+    "prefix": "Z-",
+    "country": "Zimbabwe",
+    "flag": "🇿🇼"
+  },
+  {
+    "prefix": "Z3-",
+    "country": "Macedonia",
+    "flag": "🇲🇰"
+  },
+  {
+    "prefix": "ZA-",
+    "country": "Albania",
+    "flag": "🇦🇱"
+  },
+  {
+    "prefix": "ZJ-",
+    "country": "Jersey",
+    "flag": "🇯🇪"
+  },
+  {
+    "prefix": "ZK-",
+    "country": "New Zealand",
+    "flag": "🇳🇿"
+  },
+  {
+    "prefix": "ZP-",
+    "country": "Paraguay",
+    "flag": "🇵🇾"
+  },
+  {
+    "prefix": "ZS-",
+    "country": "South Africa",
+    "flag": "🇿🇦"
+  }
+]

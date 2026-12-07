@@ -1,0 +1,8 @@
+/* Platz für die eingeblendete Aviation-Tastatur, damit Felder erreichbar bleiben. */
+html.av-keyboard-open body {
+  padding-bottom: var(--av-keyboard-height, 0px);
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
